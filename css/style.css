@@ -1,0 +1,351 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+a{
+  text-decoration: none;
+}
+/* header */
+header{
+  border-bottom: 5px solid #E2DFD8;
+}
+.train{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  font-size: 1.5rem;
+  font-weight: 800;
+  background-color: #FFFFFF;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  padding: 10px;
+}
+.first{
+  flex: 1;
+  color: black;
+}
+.blue{
+  color: #2563EB;
+  
+}
+body{ 
+    background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+    min-height: 100vh;
+}
+.rail input{
+  height: 40px;
+  width: 200px;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 0 16px;
+  font-size: 15px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+#selector, #selector1{
+  height: 40px;
+  width: 200px;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 0 16px;
+  font-size: 15px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+.rail button{
+  background: linear-gradient(135deg, #2563EB, #1d4ed8);
+  color: white;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  height: 40px;
+  width: 90px;
+  border-radius: 5px;
+}
+.bell button{
+  background: linear-gradient(135deg, #2563EB, #1d4ed8);
+  color: white;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  height: 40px;
+  width: 90px;
+  border-radius: 5px;
+}
+.div8 input{
+  height: 40px;
+  width: 200px;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 0 16px;
+  font-size: 15px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+.div11 input{
+  height: 40px;
+  width: 200px;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 0 16px;
+  font-size: 15px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+.div11 button{
+  background: linear-gradient(135deg, #2563EB, #1d4ed8);
+  color: white;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  height: 40px;
+  width: 90px;
+  border-radius: 5px;
+}
+.everything button{
+  background: linear-gradient(135deg, #2563EB, #1d4ed8);
+  color: white;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  height: 40px;
+  width: 90px;
+  border-radius: 5px;
+}
+.second{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #2563EB;
+  border-radius: 5px;
+  height: 40px;
+  width: 90px;
+  color: white;
+  font-size: 1.2rem;
+}
+.font{
+  font-style: italic;
+}
+.main{
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding: 50px;
+}
+.peri{
+  font-size: 4.5rem;
+  width: 100px;
+}
+
+.peri1{
+  color: #55476B;
+  font-size: 1.1rem;
+  width: 490px;
+}
+.rail{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  height: 200px;
+  gap: 40px;
+}
+.card{
+  display: flex;
+  gap: 10px;
+}
+.rail1{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30PX;
+}
+.input{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.station{
+  width: 100%;
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center; 
+  gap: 20px;
+}
+/* .bell{
+  width: 100%;
+} */
+.bell2{
+  display: flex;
+  gap: 10px;
+}
+.bell1{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid #55476B;
+  height: 150px;
+  width: 500px;
+  gap: 20px;
+  animation: movein 1s ease;
+}
+.bell1 button{
+  height: 13%;
+}
+@keyframes movein{
+  0%{
+    transform: translateX(-500px);
+  }
+  100%{
+    transform: translateX(0);
+  }
+}
+.bell3{
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: start;
+}
+.bell a{
+  background-color: #E5E5E5;
+}
+.create{
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+}
+.booking{
+  width: 100%;
+  min-height: 30vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+.book{
+  display: flex;
+  gap: 15px;
+  flex-direction: column;
+}
+.div8{
+  display: flex;
+  gap: 15px;
+}
+.div9{
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+}
+.div11{
+  display: flex;
+  gap: 10px;
+}
+.serfice{
+  position: fixed;
+  top: 0; 
+  left: 0;
+  width: 100%; 
+  height: 100%;
+  background-color: rgb(0, 0, 0, 0.5);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+.serfice1{
+  background-color: rgb(255, 255, 255);
+  height: 30vh;
+  width: 600px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 15px;
+}
+.div13{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+}
+.div12{
+  display: flex;
+  gap: 6px;
+}
+.cancelBtn{
+  font-size: 3rem;
+  background: none;
+  border: none;
+  position: absolute;
+  right: 15px;
+  top: 10px;
+}
+.div14 button{
+  background-color: greenyellow;
+}
+.everything{
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+.div15{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 75px;
+}
+.div16{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 130px;
+}
+.div17{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 100px;
+}
+@media (max-width: 1000px) {
+  .booking{
+    flex-direction: column;
+  }
+}
+@media (max-width: 850px){
+  .div11{
+    display: flex;
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 640px) {
+  .main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .peri{
+    width: 100%;
+    font-size: 1.5rem;
+  }
+  .rail{
+    min-height: 350px;
+  }
+  .peri1{
+    font-size: 0.9rem;
+    width: 100%;
+  }
+  .bell1{
+    width: 100%;
+  }
+}
